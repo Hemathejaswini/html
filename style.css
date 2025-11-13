@@ -1,0 +1,17 @@
+/* We are now using the Tailwind CSS framework, 
+  so this file is no longer needed for general styling.
+  All styling is done with utility classes directly in the PHP files.
+
+  Keeping your old color variables here for reference if needed.
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --background-color: #f4f7f6;
+  --text-color: #333;
+  --white-color: #fff;
+  --border-color: #ddd;
+  --danger-color: #dc3545;
+  --success-color: #28a745;
+*/
+
+/* Add any custom, non-utility styles here if necessary. 
+   For now, we can leave it empty. */

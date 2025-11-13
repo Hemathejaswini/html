@@ -1,0 +1,15 @@
+CREATE TABLE `users` (
+  `id` INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+  `username` VARCHAR(50) NOT NULL UNIQUE,
+  `password` VARCHAR(255) NOT NULL,
+  `language` VARCHAR(100) DEFAULT 'English',
+  `created_at` DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE `activity_log` (
+  `log_id` INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+  `user_id` INT NOT NULL,
+  `action` VARCHAR(255) NOT NULL,
+  `details` TEXT,
+  `log_time` DATETIME DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id)
+);
